@@ -1,9 +1,9 @@
 ## Bienvido a la wiki de laravel-form-ajax-validation!
 
 ### Contenido:
-1. [Instalación](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Installation)
-2. [Requests](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Request)
-3. [Views](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Views)
+1. [Instalación](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Instalaci%C3%B3n)
+2. [Requests](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Request_es)
+3. [Views](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Views_es)
 
 ***
 [English documentation](https://github.com/guicho0601/laravel-form-ajax-validation/wiki)
