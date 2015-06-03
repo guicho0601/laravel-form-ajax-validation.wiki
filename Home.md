@@ -9,5 +9,5 @@ This library was made using the CSS [Bootstrap](http://getbootstrap.com/) to gen
 
 ### Content:
 1. [Installation](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Installation)
-2. Requests
+2. [Requests](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Request)
 3. Views
