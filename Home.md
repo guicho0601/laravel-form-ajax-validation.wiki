@@ -8,6 +8,6 @@ This library was made using the CSS [Bootstrap](http://getbootstrap.com/) to gen
 ***
 
 ### Content:
-1. Installation
+1. [Installation](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Installation)
 2. Requests
 3. Views
