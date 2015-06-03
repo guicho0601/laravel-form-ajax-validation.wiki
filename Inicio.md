@@ -6,6 +6,8 @@
 3. [Views](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Views)
 
 ***
+[English documentation](https://github.com/guicho0601/laravel-form-ajax-validation/wiki)
+***
 
 Esta librería permite crear validaciones para los forms en las vistas de Laravel de una manera sencilla usando Ajax y los Requests de Laravel. Esto permite al desarrollador utilizar las validaciones que brinda Laravel or crear sus propias validaciones desde PHP.
 
