@@ -7,6 +7,10 @@
 
 ***
 
+[Documentación en español](https://github.com/guicho0601/laravel-form-ajax-validation/wiki/Inicio)
+
+***
+
 This library allow to create validation to forms in Laravel in a way easily using Ajax and Laravel Requests. This allow to the developer use the Laravel validations or custom validation. 
 
 This library was made using the CSS [Bootstrap](http://getbootstrap.com/) to generate the errors in the inputs. 
