@@ -3,7 +3,7 @@
 Agrega la librería desde la línea de comandos
 
 ```console
-composer require 'lrgt/laravel-form-ajax-validation:dev-master'
+composer require lrgt/laravel-form-ajax-validation
 ```
 
 O edita el composer.json
